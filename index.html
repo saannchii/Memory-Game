@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+  <title>Memory Game</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<!-- Top bar -->
+<div class="topbar">
+  <div class="title">Memory Game</div>
+  <div class="spacer"></div>
+  <button id="homeBtn" class="btn-mini" title="Go to Home">Home</button>
+  <div class="pill">Score: <strong id="score">0</strong></div>
+  <div class="pill">⏱️ <small>Time</small> <strong id="timer">10:00</strong></div>
+</div>
+
+<!-- Main content -->
+<main class="wrap">
+  <section class="grid" id="grid" aria-label="Memory cards grid"></section>
+  <footer>Tap two cards to find a matching pair (word ↔ image).</footer>
+</main>
+
+<!-- Landing / Start -->
+<div class="landing" id="landing">
+  <div class="panel">
+    <h1>Memory Game</h1>
+    <p>Elige el tablero y pulsa Start.</p>
+    <div class="seg" role="group" aria-label="Board size selector">
+      <button class="opt" id="opt24" data-pairs="12">🧩 24 cartas (12 pares)</button>
+      <button class="opt" id="opt32" data-pairs="16">🧩 32 cartas (16 pares)</button>
+      <button class="opt" id="opt64" data-pairs="32">🧩 64 cartas (32 pares)</button>
+    </div>
+    <button class="btn" id="startBtn" disabled>Start</button>
+  </div>
+</div>
+
+<!-- Time Up / Result -->
+<div class="overlay" id="result">
+  <div class="card-plate">
+    <h2 style="margin-top:0">¡Tiempo agotado! ⏰</h2>
+    <p id="finalMsg">Great effort!</p>
+    <div class="row">
+      <button class="btn" id="restartBtn">Restart</button>
+      <button class="btn ghost" id="homeOverlayBtn">Home</button>
+    </div>
+  </div>
+</div>
+
+<script defer src="script.js"></script>
+</body>
+</html>
